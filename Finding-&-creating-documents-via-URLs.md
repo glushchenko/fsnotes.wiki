@@ -1,7 +1,9 @@
 ## Finding existing notes
-fsnotes://find/searchstring1%20searchstring2
+You can create search FSNotes for a specific note using a URL in the following format:
 
-> Note: the search string will need to be url encoded. In the above example, "searchstring1 searchstring2"  encodes as "searchstring1%20searchstring2"
+* fsnotes://find/searchstring1%20searchstring2
+
+> Hint: in this and the following URLs, the strings will need to be url encoded. In the above example, "searchstring1 searchstring2"  encodes as "searchstring1%20searchstring2".
 
 ## Creating new notes
 You can create new note files using URLs in the following formats:
