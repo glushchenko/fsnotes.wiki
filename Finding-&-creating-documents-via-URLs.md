@@ -25,4 +25,4 @@ FSNotes also provides the following URLs which are backwards-compatible with tho
 * nv://make/?title=URI-escaped-title&txt=URI-escaped-plain-text
 * nv://make/?txt=URI-escaped-plain-text
 
-Additionally, the above URLs are accessible by `nvalt://`
+Additionally, the above URLs are also accessible by `nvalt://`
