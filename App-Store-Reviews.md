@@ -6,5 +6,5 @@ Often App Store Reviews will request features, or complain about features that d
 - iOS
   - https://fnd.io/#/ud/ios-universal-app/1346501102-fsnotes-manager-by-oleksandr-glushchenko
 
-## FSNotes Review Catcher (Slack required)
-https://join.slack.com/t/fsnotes/shared_invite/enQtNTQ0MDk5MDgwNDM4LWVmOGI5NGMzODA3Y2NlYWFmMzU1NWQ4MDM1MzAxNDU3NzVkMzhkYTQ2NTE3NTY3ZDk4YWQ2YzgwOTA1OTU1NmE
+## FSNotes Review Bot
+[View in Slack](https://join.slack.com/t/fsnotes/shared_invite/enQtNTQ0MDk5MDgwNDM4LWVmOGI5NGMzODA3Y2NlYWFmMzU1NWQ4MDM1MzAxNDU3NzVkMzhkYTQ2NTE3NTY3ZDk4YWQ2YzgwOTA1OTU1NmE)
