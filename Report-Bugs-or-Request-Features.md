@@ -1,0 +1,1 @@
+Use this form: https://github.com/glushchenko/fsnotes/issues/new/choose
