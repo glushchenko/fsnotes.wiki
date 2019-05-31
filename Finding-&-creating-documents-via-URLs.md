@@ -1,7 +1,11 @@
 ## Finding existing notes
-You can create search FSNotes for a specific note using a URL in the following format:
+You can search FSNotes for specific contents using a URL in the following format:
 
 * fsnotes://find/searchstring1%20searchstring2
+
+This URL searches all note titles and body text for the search string and displays _all_ matches. So, in this example that is the presence of **both** _searchstring1_ and _searchstring2_.
+
+FSNotes also has an option to `Copy URL` for a note, which is the title of the note as it is at that point in time. Renaming a note at a later date will cause the old URL to no longer find the expected match.
 
 > Hint: in this and the following URLs, the strings will need to be url encoded. In the above example, "searchstring1 searchstring2"  encodes as "searchstring1%20searchstring2".
 
