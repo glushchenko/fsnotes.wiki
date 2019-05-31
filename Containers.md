@@ -31,4 +31,7 @@ The RNCryptor data format is cross-platform and there are many implementations. 
 > Random IV  
 > Encrypt-then-hash HMAC  
 
-You can decrypt any FSNotes note with key with [Python](https://github.com/RNCryptor/RNCryptor-python) or ruby, JS, etc. Full list you can found [here](https://github.com/RNCryptor) Unzip and have fun with usual Text Bundle.
+### Open and cross platform
+
+1. You can decrypt any FSNotes note with [Python](https://github.com/RNCryptor/RNCryptor-python) or Ruby, JS, etc. (full list you can found [here](https://github.com/RNCryptor))
+2. Unzip and have fun with usual Text Bundle.
