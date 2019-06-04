@@ -9,8 +9,11 @@ This [Alfred](https://www.alfredapp.com) workflow offers the following functions
 To choose from a list of all functions use the <kbd>fs</kbd> keyword.
 
 ## Download
-[FSNotes-AlfredWorkflow.zip](https://github.com/glushchenko/fsnotes/files/3253647/FSNotes-AlfredWorkflow.zip)
+[FSNotes-AlfredWorkflow.zip](https://github.com/glushchenko/fsnotes/files/3253658/FSNotes-AlfredWorkflow.zip)
 (version 1.0)
 
 ## Screenshot
-> ![Screen shot 2019-06-04 at 18 21 08](https://user-images.githubusercontent.com/49612/58899732-936cc780-86f5-11e9-8b9c-b8609b45dc27.png)
+> ![Screen shot 2019-06-04 at 18 23 21](https://user-images.githubusercontent.com/49612/58899885-e0e93480-86f5-11e9-8a4c-793403c6b6a8.png)
+
+## To Do
+- support for .etp encrypted TextPack extension 
