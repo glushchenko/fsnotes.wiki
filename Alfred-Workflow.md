@@ -1,9 +1,11 @@
 This [Alfred](https://www.alfredapp.com) workflow offers the following functions:
 
-- Search (for phrase) <kbd>fs</kbd> or <kbd>fss</kbd>
-- Create (specify title) <kbd>fs</kbd> or <kbd>fst</kbd>
-- Create from clipboard (specify title) <kbd>fs</kbd> or <kbd>fsc</kbd>
-- Create blank note <kbd>fs</kbd> or <kbd>fsn</kbd>
+- <kbd>fss</kbd> Search... _(for phrase)_
+- <kbd>fst</kbd> Create... _(specify title)_
+- <kbd>fsc</kbd> Create from Clipboard... _(specify title)_
+- <kbd>fsn</kbd> Create blank note
+
+For a list of functions you can use <kbd>fs</kbd> keyword.
 
 ## Download
 [FSNotes.zip](https://github.com/glushchenko/fsnotes/files/3253555/FSNotes.zip) 
