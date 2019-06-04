@@ -13,4 +13,4 @@ To choose from a list of all functions use the <kbd>fs</kbd> keyword.
 (version 1.0)
 
 ## Screenshot
-![Screen shot 2019-06-04 at 18 21 08](https://user-images.githubusercontent.com/49612/58899732-936cc780-86f5-11e9-8b9c-b8609b45dc27.png)
+> ![Screen shot 2019-06-04 at 18 21 08](https://user-images.githubusercontent.com/49612/58899732-936cc780-86f5-11e9-8b9c-b8609b45dc27.png)
