@@ -5,7 +5,7 @@ This [Alfred](https://www.alfredapp.com) workflow offers the following functions
 - <kbd>fsc</kbd> Create from Clipboard... _(specify title)_
 - <kbd>fsn</kbd> Create blank note
 
-For a list of functions you can use <kbd>fs</kbd> keyword.
+For a list of functions you can use the <kbd>fs</kbd> keyword.
 
 ## Download
 [FSNotes.zip](https://github.com/glushchenko/fsnotes/files/3253555/FSNotes.zip) 
