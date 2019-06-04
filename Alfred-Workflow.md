@@ -8,8 +8,9 @@ This [Alfred](https://www.alfredapp.com) workflow offers the following functions
 To choose from a list of all functions use the <kbd>fs</kbd> keyword.
 
 ## Download
-[FSNotes.zip](https://github.com/glushchenko/fsnotes/files/3253555/FSNotes.zip) 
-(version 0.2)
+[FSNotes-AlfredWorkflow.zip](https://github.com/glushchenko/fsnotes/files/3253643/FSNotes-AlfredWorkflow.zip)
+(version 1.0)
 
 ## Screenshot
-![Screen shot 2019-06-04 at 17 56 12](https://user-images.githubusercontent.com/49612/58898270-273c9480-86f2-11e9-94e2-4059ccda7f54.png)
+![Screen shot 2019-06-04 at 18 13 19](https://user-images.githubusercontent.com/49612/58899506-075aa000-86f5-11e9-84a6-da633d7b1e0a.png)
+
