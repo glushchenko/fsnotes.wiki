@@ -6,8 +6,8 @@ This [Alfred](https://www.alfredapp.com) workflow offers the following functions
 - Create blank note
 
 ## Download
-version 0.2
 [FSNotes.zip](https://github.com/glushchenko/fsnotes/files/3253555/FSNotes.zip) 
+(version 0.2)
 
 ## Screenshot
 
