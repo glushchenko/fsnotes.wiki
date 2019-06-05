@@ -16,4 +16,4 @@ To choose from a list of all functions use the <kbd>fs</kbd> keyword.
 > ![Screen shot 2019-06-04 at 18 27 55](https://user-images.githubusercontent.com/49612/58900163-8d2b1b00-86f6-11e9-981d-27a18bd27a5f.png)
 
 ## To Do
-- Add support for .etp encrypted TextPack bundle (blocked by #605)
+- Add support for .etp encrypted TextPack bundle (blocked by [#605](https://github.com/glushchenko/fsnotes/issues/605))
