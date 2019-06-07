@@ -9,7 +9,7 @@ This [Alfred](https://www.alfredapp.com) workflow offers the following functions
 To choose from a list of all functions use the <kbd>fs</kbd> keyword.
 
 ## Download
-[FSNotes-AlfredWorkflow.zip](https://github.com/glushchenko/fsnotes/files/3253658/FSNotes-AlfredWorkflow.zip)
+[FSNotes-AlfredWorkflow.zip](https://github.com/glushchenko/fsnotes/files/3266138/FSNotes-AlfredWorkflow.zip)
 (version 2.0)
 
 ## Changelog
@@ -27,7 +27,7 @@ See https://github.com/glushchenko/fsnotes
 - Added Create from Clipboard...
 
 ## Screenshots
-> ![Screen shot 2019-06-04 at 18 27 55](https://user-images.githubusercontent.com/49612/58900163-8d2b1b00-86f6-11e9-981d-27a18bd27a5f.png)
+> ![Screen shot 2019-06-07 at 14 41 06](https://user-images.githubusercontent.com/49612/59108347-956f9a00-8932-11e9-9026-1d34f44cdfb9.png)
 
 > ![Screen shot 2019-06-05 at 16 31 15](https://user-images.githubusercontent.com/49612/58969319-6aa90880-87af-11e9-93e6-6900356d9a2c.png)
 
