@@ -14,8 +14,6 @@ To choose from a list of all functions use the <kbd>fs</kbd> keyword.
 
 ## Changelog
 
-See https://github.com/glushchenko/fsnotes
-
 2.0
 + Added: Import... feature
 + Added: Encrypted TextPack .etp support
