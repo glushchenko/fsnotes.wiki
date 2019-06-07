@@ -18,7 +18,7 @@ See https://github.com/glushchenko/fsnotes
 
 2.0
 - Added Import... feature
-- Added Encrypted TextPack support
+- Added Encrypted TextPack .etp support
 
 1.0
 - Added Open...
