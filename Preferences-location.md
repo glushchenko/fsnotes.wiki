@@ -1,0 +1,1 @@
+`~/Library/Containers/co.fluder.FSNotes/Data/Library/Preferences/co.fluder.FSNotes.plist`
