@@ -1,3 +1,5 @@
+## Using System Preferences
+
 You can assign your own keyboard shortcuts to any menu item using: 
 
 System Preferences > Keyboard > Shortcuts
@@ -13,3 +15,9 @@ System Preferences > Keyboard > Shortcuts
 - and in FSNotes:
 
   ![Screen shot 2019-05-31 at 12 11 32](https://user-images.githubusercontent.com/49612/58702288-4909e480-839d-11e9-89e6-d5f84d9229d4.png)
+
+## Using Terminal
+
+If you want to use <kbd>Cmd</kbd>+<kbd>Delete</kbd> for "delete text to beginning of line" you can change the "delete note" hotkey to <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>Delete</kbd>. This can be done in Terminal as follows:
+
+`defaults write co.fluder.FSNotes NSUserKeyEquivalents -dict-add 'Delete' '@$\U0008';`
