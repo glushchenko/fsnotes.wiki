@@ -1,0 +1,8 @@
+Services let people access functionality in one app from another. An app that provides services advertises the operations it can perform on particular types of data. The system then intelligently exposes its services in the app menu and in contextual menus that appear when Control-clicking text, files, and other kinds of data. For example, a service for creating a Mail message is available when you have selected text.
+— [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/macos/extensions/services/)
+
+## Tutorial
+- https://coderwall.com/p/prke1w/sort-lines-of-text-in-any-osx-application
+
+## Downloads
+- [Sort Lines](https://github.com/glushchenko/fsnotes/files/3374111/Sort.Lines.zip)
