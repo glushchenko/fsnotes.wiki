@@ -5,5 +5,5 @@ Services let people access functionality in one app from another. An app that pr
 - https://coderwall.com/p/prke1w/sort-lines-of-text-in-any-osx-application
 
 ## Downloads
-- [Add Selection to FSNotes](https://github.com/glushchenko/fsnotes/files/3662175/Add.Selection.to.FSNotes.workflow.zip)
+- [Add Selection to FSNotes.workflow.zip](https://github.com/glushchenko/fsnotes/files/3663216/Add.Selection.to.FSNotes.workflow.zip)
 - [Sort Lines](https://github.com/glushchenko/fsnotes/files/3374111/Sort.Lines.zip)
