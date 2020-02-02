@@ -6,4 +6,5 @@ Services let people access functionality in one app from another. An app that pr
 
 ## Downloads
 - [Add Selection to FSNotes](https://github.com/glushchenko/fsnotes/files/3663216/Add.Selection.to.FSNotes.workflow.zip)
+- [Estimated Reading Time.zip](https://github.com/glushchenko/fsnotes/files/4144327/Estimated.Reading.Time.zip)
 - [Sort Lines](https://github.com/glushchenko/fsnotes/files/3374111/Sort.Lines.zip)
