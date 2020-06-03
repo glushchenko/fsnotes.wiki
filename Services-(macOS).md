@@ -1,7 +1,7 @@
-Services let people access functionality in one app from another. An app that provides services advertises the operations it can perform on particular types of data. The system then intelligently exposes its services in the app menu and in contextual menus that appear when Control-clicking text, files, and other kinds of data. For example, a service for creating a Mail message is available when you have selected text.
+> Services let people access functionality in one app from another. An app that provides services advertises the operations it can perform on particular types of data. The system then intelligently exposes its services in the app menu and in contextual menus that appear when Control-clicking text, files, and other kinds of data. For example, a service for creating a Mail message is available when you have selected text.
 — [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/macos/extensions/services/)
-
-Services are sometimes known as Quick Actions.
+> 
+> Services are sometimes known as Quick Actions.
 
 With regards to FSNotes they allow us to use features of macOS and other apps to do things that FSNotes cannot do natively.
 
