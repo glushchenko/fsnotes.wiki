@@ -5,7 +5,7 @@
 
 With regards to FSNotes: Services allow use if features from macOS and other apps to do things that FSNotes cannot do natively.
 
-## Tutorial
+## Tutorial: Creating a Service
 - https://coderwall.com/p/prke1w/sort-lines-of-text-in-any-osx-application
 
 ## Downloads
