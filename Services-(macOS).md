@@ -3,7 +3,7 @@
 > 
 > Services are sometimes known as Quick Actions.
 
-Services allow the use of features from macOS and other apps to do things that FSNotes cannot do natively.
+Services allow use of features from macOS and other apps to do things that FSNotes cannot do itself.
 
 ## Tutorial: Creating a Service
 - https://coderwall.com/p/prke1w/sort-lines-of-text-in-any-osx-application
