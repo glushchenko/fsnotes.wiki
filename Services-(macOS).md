@@ -3,6 +3,8 @@ Services let people access functionality in one app from another. An app that pr
 
 Services are sometimes known as Quick Actions.
 
+With regards to FSNotes they allow us to use features of macOS and other apps to do things that FSNotes cannot do natively.
+
 ## Tutorial
 - https://coderwall.com/p/prke1w/sort-lines-of-text-in-any-osx-application
 
