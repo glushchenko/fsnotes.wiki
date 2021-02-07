@@ -6,3 +6,13 @@ Experimental and advanced settings can be added through the command line interfa
 defaults write co.fluder.FSNotes autoInsertHeader -bool false
 ```
 
+### Hide/show directories in sidebar (FSNotes 4.9.7+)
+
+```
+xattr -w "es.fsnot.hidden.dir" true path/To/DirName
+```
+
+```
+xattr -w "es.fsnot.hidden.dir" false path/To/DirName
+```
+
