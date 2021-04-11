@@ -16,7 +16,7 @@ xattr -w "es.fsnot.hidden.dir" true path/To/DirName
 xattr -w "es.fsnot.hidden.dir" false path/To/DirName
 ```
 
-### Disables code syntax highlighter
+### Disables code syntax highlighter (FSNotes 4.9.11+)
 
 By default: enabled
 
