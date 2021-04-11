@@ -16,3 +16,10 @@ xattr -w "es.fsnot.hidden.dir" true path/To/DirName
 xattr -w "es.fsnot.hidden.dir" false path/To/DirName
 ```
 
+### Disables code syntax highlighter
+
+By default: enabled
+
+```
+defaults write co.fluder.FSNotes codeBlocksWithSyntaxHighlighting -bool false 
+```
