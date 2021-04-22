@@ -1,6 +1,6 @@
 Welcome to the FSNotes Wiki!
 
-Please see the list of Pages to the right.
+**Please see the list of Pages to the right.**
 
 Install using Homebrew: 
 ```
