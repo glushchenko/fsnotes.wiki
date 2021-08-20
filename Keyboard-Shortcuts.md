@@ -78,7 +78,7 @@ The below shortcuts can be found in the menu and can be remapped [like this](htt
 | Check Document Now | <kbd>command</kbd> + <kbd>;</kbd> |
 | Start Dictation | <kbd>Fn</kbd> <kbd>Fn</kbd> |
 | Emoji & Symbols | <kbd>control</kbd> + <kbd>command</kbd> + <kbd>Space</kbd> |
-
+| Open link under cursor | <kbd>command</kbd> + <kbd>O</kbd> |
 
 ### Format
 |Action|Shortcut|
