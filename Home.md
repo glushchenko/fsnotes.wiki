@@ -1,3 +1,5 @@
-Welcome to the FSNotes Wiki!
+## GitHub Releases
 
-**Please see the list of Pages to the right.**
+Download the latest development release:
+
+[https://github.com/glushchenko/fsnotes/releases/latest](https://bit.ly/3JmCxn3)
