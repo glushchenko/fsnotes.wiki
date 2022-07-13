@@ -17,6 +17,8 @@ You can create new note files using URLs in the following formats:
 * fsnotes://new/?title=URI-escaped-title&txt=URI-escaped-plain-text
 * fsnotes://new/?txt=URI-escaped-plain-text
 
+If a note with the same title already exists, a ` 2` (or higher) will be appended to the title of the new note.
+
 ## nvALT compatibility
 FSNotes also provides the following URLs which are backwards-compatible with those provided by nvALT:
 
