@@ -15,7 +15,7 @@ To choose from a list of all functions use the <kbd>fs</kbd> keyword.
 ## Changelog
 
 2.2
-+ Remove the dependency on Python which no longer comes with macOS (thanks to iandol)
++ Remove the dependency on Python which no longer comes with macOS (thanks to [iandol](https://github.com/iandol))
 
 2.1
 + Fixed: Create from Clipboard...
