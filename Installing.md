@@ -14,8 +14,8 @@ Download the latest development release:
 
 Install using Homebrew:
 
-`brew cask install fsnotes`
+`brew install --cask fsnotes`
 
 or
 
-`brew install --cask fsnotes`
+`brew cask install fsnotes` (deprecated since Homebrew [2.6.0](https://github.com/Homebrew/brew/releases/tag/2.6.0))
