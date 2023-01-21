@@ -9,7 +9,7 @@ This [Alfred](https://www.alfredapp.com) workflow offers the following functions
 To choose from a list of all functions use the <kbd>fs</kbd> keyword.
 
 ## Installation
-Please use the [Alfred Gallery](https://alfred.app/workflows/gingerbeardman/fsnotes/)
+Please use the [Alfred Gallery](https://alfred.app/workflows/gingerbeardman/fsnotes/) so thaw you receive automatic updates.
 
 ## Source code
 https://github.com/gingerbeardman/fsnotes-alfred-workflow/
