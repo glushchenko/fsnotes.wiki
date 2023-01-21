@@ -1,9 +1,3 @@
-**NOTE: ** the latest version of the workflow is now available directly from the Alfred Gallery:
-
-https://alfred.app/workflows/gingerbeardman/fsnotes/
-
------------------
-
 This [Alfred](https://www.alfredapp.com) workflow offers the following functions:
 
 - <kbd>fsf</kbd> Open... _(choose from list of files in FSNotes default storage folder, required)_
@@ -14,8 +8,8 @@ This [Alfred](https://www.alfredapp.com) workflow offers the following functions
 
 To choose from a list of all functions use the <kbd>fs</kbd> keyword.
 
-## Download
-[Latest release](https://github.com/gingerbeardman/fsnotes-alfred-workflow/releases/latest/download/FSNotes.alfredworkflow)
+## Installation
+Please use the [Alfred Gallery](https://alfred.app/workflows/gingerbeardman/fsnotes/)
 
 ## Source code
 https://github.com/gingerbeardman/fsnotes-alfred-workflow/
