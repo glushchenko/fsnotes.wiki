@@ -5,6 +5,7 @@ This [Alfred](https://www.alfredapp.com) workflow offers the following functions
 - <kbd>fss</kbd> Search... _(matches filename or phrase, required)_
 - <kbd>fsc</kbd> Create from Clipboard... _(specify title, optional)_
 - <kbd>fsn</kbd> Create... _(specify title, optional)_
+- <kbd>fsj</kbd> Create weekly journal note
 - Universal Action to import Selected Text or from Clipboard History... (specify title, optional)
 - File Action to add a file
 
