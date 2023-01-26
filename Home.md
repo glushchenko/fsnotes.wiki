@@ -2,7 +2,7 @@
 
 Download the latest development release:
 
-[https://github.com/glushchenko/fsnotes/releases/latest](https://bit.ly/3JmCxn3)
+[https://github.com/glushchenko/fsnotes/releases/latest]([https://github.com/glushchenko/fsnotes/releases/latest](https://bit.ly/3JmCxn3))
 
 ## For developers
 
