@@ -7,9 +7,11 @@ Services allow use of features from macOS/apps to do things that FSNotes cannot 
 
 ## Using a Service
 1. Open the Services menu
-   - (current App title) menu > Services
+   - FSNotes menu > Services
    - or: Right-click context menu > Services
 2. Choose a Service
+
+Note that any selected text will be passed to the service you choose.
 
 ## Tutorials: How to Create a Service
 - [Word & Character Count (step by step description)](https://www.macrumors.com/how-to/system-wide-word-count-service-macos/)
