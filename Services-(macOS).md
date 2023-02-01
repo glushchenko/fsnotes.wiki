@@ -7,7 +7,7 @@ Services allow use of features from macOS/apps to do things that FSNotes cannot 
 
 ## Using a Service
 1. Open the Services menu
-   - Apple menu > Services
+   - (current App title) menu > Services
    - or: Right-click context menu > Services
 2. Choose a Service
 
