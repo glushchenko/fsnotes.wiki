@@ -20,5 +20,5 @@ Services allow use of features from macOS/apps to do things that FSNotes cannot 
 - [Add Selection to FSNotes](https://github.com/glushchenko/fsnotes/files/3663216/Add.Selection.to.FSNotes.workflow.zip)
 - [Add Selection as Markdown to FSNotes](https://github.com/glushchenko/fsnotes/files/4516615/Add.Selection.as.Markdown.to.FSNotes.workflow.zip)
 - [Estimated Reading Time](https://github.com/glushchenko/fsnotes/files/4144327/Estimated.Reading.Time.zip)
-- [Sort Lines](https://github.com/glushchenko/fsnotes/files/3374111/Sort.Lines.zip)
+- [Sort Lines (replaces selection)](https://github.com/glushchenko/fsnotes/files/3374111/Sort.Lines.zip)
 - [Word Count (as notification)](https://github.com/glushchenko/fsnotes/files/10558987/Word.Count.zip)
