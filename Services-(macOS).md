@@ -23,4 +23,4 @@ Note that any selected text will be passed to the service you choose.
 - [Add Selection as Markdown to FSNotes](https://github.com/glushchenko/fsnotes/files/4516615/Add.Selection.as.Markdown.to.FSNotes.workflow.zip)
 - [Estimated Reading Time (as notification)](https://github.com/glushchenko/fsnotes/files/4144327/Estimated.Reading.Time.zip)
 - [Sort Lines (replaces selection)](https://github.com/glushchenko/fsnotes/files/3374111/Sort.Lines.zip)
-- [Word Count (as notification)](https://github.com/glushchenko/fsnotes/files/10558987/Word.Count.zip)
+- [Word Count (as notification)](https://github.com/glushchenko/fsnotes/files/10559145/Word.Count.workflow.zip)
