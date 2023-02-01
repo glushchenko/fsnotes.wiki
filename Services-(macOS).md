@@ -11,8 +11,8 @@ Services allow use of features from macOS/apps to do things that FSNotes cannot 
    - or: Right-click context menu > Services
 2. Choose a Service
 
-## Tutorials
-- [Creating a Service](https://coderwall.com/p/prke1w/sort-lines-of-text-in-any-osx-application)
+## Tutorials: How to Create a Service
+- [Sort Lines](https://coderwall.com/p/prke1w/sort-lines-of-text-in-any-osx-application)
 - [Word Count Service](https://www.macrumors.com/how-to/system-wide-word-count-service-macos/)
 - [Line, Word and Character Count](https://gist.github.com/mjclemente/28271bfebfedc58fa44b14aa052c8921)
 
