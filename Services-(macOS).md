@@ -14,15 +14,15 @@ Services allow use of features from macOS/apps to do things that FSNotes cannot 
 Note that any selected text will be passed to the service you choose.
 
 ## Tutorials: How to Create a Service
-- [Word & Character Count (step by step description)](https://www.macrumors.com/how-to/system-wide-word-count-service-macos/)
-- [Word & Character Count (short description)](https://gist.github.com/mjclemente/28271bfebfedc58fa44b14aa052c8921)
-- [Sort Lines (including setting a hotkey)](https://coderwall.com/p/prke1w/sort-lines-of-text-in-any-osx-application)
+- [Word & Character Count](https://www.macrumors.com/how-to/system-wide-word-count-service-macos/) (step by step description)
+- [Word & Character Count](https://gist.github.com/mjclemente/28271bfebfedc58fa44b14aa052c8921) (short description)
+- [Sort Lines](https://coderwall.com/p/prke1w/sort-lines-of-text-in-any-osx-application) (including setting a hotkey)
 - [Insert Date & Time](https://discussions.apple.com/thread/8651300)
 
 ## Downloads
 - [Add Selection to FSNotes](https://github.com/glushchenko/fsnotes/files/3663216/Add.Selection.to.FSNotes.workflow.zip)
 - [Add Selection as Markdown to FSNotes](https://github.com/glushchenko/fsnotes/files/4516615/Add.Selection.as.Markdown.to.FSNotes.workflow.zip)
-- [Estimated Reading Time (as notification)](https://github.com/glushchenko/fsnotes/files/4144327/Estimated.Reading.Time.zip)
+- [Estimated Reading Time](https://github.com/glushchenko/fsnotes/files/4144327/Estimated.Reading.Time.zip) (as notification)
 - [Open](https://github.com/glushchenko/fsnotes/files/14824797/Open.zip) for opening file links in their default app
-- [Sort Lines (replaces selection)](https://github.com/glushchenko/fsnotes/files/3374111/Sort.Lines.zip)
-- [Word Count (as notification)](https://github.com/glushchenko/fsnotes/files/10559145/Word.Count.workflow.zip)
+- [Sort Lines](https://github.com/glushchenko/fsnotes/files/3374111/Sort.Lines.zip) (replaces selection)
+- [Word Count](https://github.com/glushchenko/fsnotes/files/10559145/Word.Count.workflow.zip) (as notification)
