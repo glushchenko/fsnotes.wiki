@@ -23,6 +23,6 @@ Note that any selected text will be passed to the service you choose.
 - [Add Selection to FSNotes](https://github.com/glushchenko/fsnotes/files/3663216/Add.Selection.to.FSNotes.workflow.zip)
 - [Add Selection as Markdown to FSNotes](https://github.com/glushchenko/fsnotes/files/4516615/Add.Selection.as.Markdown.to.FSNotes.workflow.zip)
 - [Estimated Reading Time](https://github.com/glushchenko/fsnotes/files/4144327/Estimated.Reading.Time.zip) (as notification)
-- [Open](https://github.com/glushchenko/fsnotes/files/14824797/Open.zip) for opening file links in their default app
+- [Open](https://github.com/glushchenko/fsnotes/files/14824797/Open.zip) (opens a file link in its default application)
 - [Sort Lines](https://github.com/glushchenko/fsnotes/files/3374111/Sort.Lines.zip) (replaces selection)
 - [Word Count](https://github.com/glushchenko/fsnotes/files/10559145/Word.Count.workflow.zip) (as notification)
