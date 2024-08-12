@@ -32,7 +32,9 @@ defaults write co.fluder.FSNotes codeBlocksWithSyntaxHighlighting -bool false
 defaults write co.fluder.FSNotes searchHighlighting -bool false
 ```
 
-### Maximum sub directories limit (https://github.com/glushchenko/fsnotes/issues/1418)
+### Maximum sub directories limit
+
+https://github.com/glushchenko/fsnotes/issues/1418
 
 ```
 defaults write co.fluder.FSNotes maxChildDirs -integer 500
