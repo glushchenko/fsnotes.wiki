@@ -32,7 +32,6 @@ The below shortcuts can be found in the menu and can be remapped [like this](htt
 | Close | <kbd>command</kbd> + <kbd>W</kbd> |
 | Import | <kbd>shift</kbd> + <kbd>command</kbd> + <kbd>O</kbd> |
 | New | <kbd>command</kbd> + <kbd>N</kbd> |
-| New RTF | <kbd>shift</kbd> + <kbd>command</kbd> + <kbd>N</kbd> |
 | Search and Create | <kbd>command</kbd> + <kbd>L</kbd> |
 | Duplicate | <kbd>command</kbd> + <kbd>D</kbd> |
 | Rename | <kbd>command</kbd> + <kbd>R</kbd> |
