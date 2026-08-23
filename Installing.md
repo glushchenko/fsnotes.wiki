@@ -8,7 +8,7 @@ https://apps.apple.com/gb/app/fsnotes/id1277179284?mt=12
 
 Download the latest development release:
 
-[https://github.com/glushchenko/fsnotes/releases/latest](https://bit.ly/3N08Me4)
+[https://github.com/glushchenko/fsnotes/releases/latest](https://github.com/glushchenko/fsnotes/releases/latest)
 
 ## Homebrew
 
