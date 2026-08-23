@@ -11,19 +11,7 @@ Step 1. Copy source code:
 
 `git clone https://github.com/glushchenko/fsnotes.git`
 
-Step 2. Intsall cocoapods https://cocoapods.org/
-
-`brew install cocoapods`
-
-or
-
-`sudo gem install cocoapods`
-
-Step 3. Install pod deps
-
-`cd fsnotes && pod install`
-
-Step 4. Install XCode and compile app:
+Step 2. Install Xcode and compile app:
 
 Open FSNotes.xcworkspace file from project root.
 
